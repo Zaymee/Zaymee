@@ -2,7 +2,7 @@
 
 I'm a third-year **Bachelor of Computing (Honours)** student at **Queen's University** majoring in **Cybersecurity** with a minor in **Economics** (Expected May 2028). 
 
-I focus on bridging the gap between technical security concepts and people—specializing in **Security Awareness, Technical Enablement, and Cyber Risk**[cite: 2].
+I focus on bridging the gap between technical security concepts and people, specializing in **Security Awareness, Technical Enablement, and Cyber Risk**[cite: 2].
 
 ---
 
