@@ -7,9 +7,9 @@ I focus on bridging the gap between technical security concepts and people, spec
 ---
 
 ### 🎯 Leadership & Teaching Highlights
-- **Education Director @ Queen's Web Development Club (QWeb):** Designed tutorial materials and led hands-on workshops covering HTML, CSS, JavaScript, React, MongoDB, and Git[cite: 2].
-- **Founder & Co-Chair @ QMSI:** Founded the Queen's Malaysian, Singaporean, and Indonesian Student Association to build community and host cultural events[cite: 2].
-- **Curriculum Development Executive @ Agmo Academy:** Built a 32-week programming and mechatronics curriculum for elementary learners[cite: 2].
+- **Education Director @ Queen's Web Development Club (QWeb):** Designed tutorial materials and led hands-on workshops covering HTML, CSS, JavaScript, React, MongoDB, and Git.
+- **Founder & Co-Chair @ QMSI:** Founded the Queen's Malaysian, Singaporean, and Indonesian Student Association to build community and host cultural events.
+- **Curriculum Development Executive @ Agmo Academy:** Built a 32-week programming and mechatronics curriculum for elementary learners.
 - **Mathematics Tutor @ Mentorhood:** Deliver individualized math instruction and problem-solving coaching for Grades 2–9.
 
 ---
