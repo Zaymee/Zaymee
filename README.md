@@ -2,7 +2,7 @@
 
 I'm a third-year **Bachelor of Computing (Honours)** student at **Queen's University** majoring in **Cybersecurity** with a minor in **Economics** (Expected May 2028). 
 
-I focus on bridging the gap between technical security concepts and people, specializing in **Security Awareness, Technical Enablement, and Cyber Risk**[cite: 2].
+I focus on bridging the gap between technical security concepts and people, specializing in **Security Awareness, Technical Enablement, and Cyber Risk**.
 
 ---
 
@@ -21,5 +21,5 @@ I focus on bridging the gap between technical security concepts and people, spec
 ---
 
 ### 📫 Connect With Me
-- **LinkedIn:** [linkedin.com/in/felix-low-7b2418115](https://linkedin.com/in/felix-low-7b2418115)[cite: 2]
+- **LinkedIn:** [linkedin.com/in/felix-low-7b2418115](https://linkedin.com/in/felix-low-7b2418115)
 - **Email:** 24gwg@queensu.ca
