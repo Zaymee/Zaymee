@@ -15,7 +15,7 @@ I focus on bridging the gap between technical security concepts and people, spec
 ---
 
 ### 🛠️ Technical Toolkit
-- **Languages & Web:** Python, Java, JavaScript, React, HTML, CSS, MongoDB, Git[cite: 2]
+- **Languages & Web:** Python, Java, JavaScript, React, HTML, CSS, MongoDB, Git
 - **Focus Areas:** Cybersecurity Awareness, Software Quality & Testing, Curriculum Design, Stakeholder Communication
 
 ---
